@@ -1,0 +1,13 @@
+com/example/demo/UserRepository.class
+com/example/demo/CustomUserDetailsService.class
+com/example/demo/JwtService.class
+com/example/demo/AuthController.class
+com/example/demo/Securityconfig.class
+com/example/demo/PasswordConfig.class
+com/example/demo/JwtAuthenticationFilter.class
+com/example/demo/DemoApplication.class
+com/example/demo/RegisterRequest.class
+com/example/demo/LoginRequest.class
+com/example/demo/User.class
+com/example/demo/Subscription.class
+com/example/demo/AuthResponse.class
